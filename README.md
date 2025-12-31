@@ -1,16 +1,88 @@
-# React + Vite
+<h1>Features</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+&nbsp; &nbsp;
 
-Currently, two official plugins are available:
+<ul><h2>Landing Page</h2>
+<br/>
+<li>Awareness message related to cancer</li>
+<li>Banner image for visual impact</li>
+<li>Clean and simple UI</li>
+ </ul>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+&nbsp; &nbsp;
 
-## React Compiler
+<ul>
+<h2>Input fields:</h2>
+<br/>
+<li>Name</li>
+<li>Email</li>
+<li>Message</li>
+<li>Frontend-only form handling</li>
+<li>No database storage </li>
+</ul>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+&nbsp;  &nbsp;
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<ul>
+<h2>Real-Time Quotes </h2>
+<br/>
+<li>Fetches inspirational quotes dynamically</li>
+<li>Uses a public quotes API</li>
+<li>Enhances emotional and motivational support</li>
+<li>Responsive Design</li>
+<li>Works on mobile, tablet, and desktop screens</li>
+</ul>
+
+
+&nbsp; &nbsp;
+
+
+<ul>
+<h1>Technology Stack</h1>
+<h3>Frontend</h3>
+<br/>
+<li>React.js</li>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>JavaScript (ES6)</li>
+<li>Axios (for API requests)</li>
+</ul>
+
+&nbsp; &nbsp;
+
+<ul>
+<h2>Usage</h2>
+<br/>
+<li>View cancer awareness content on the landing page</li>
+<li>Submit messages through the contact form</li>
+<li>Read real-time motivational quotes fetched from the API</li>
+</ul>
+
+
+
+&nbsp; &nbsp;
+
+<ul>
+<h2>Future Scope</h2>
+<br/>
+<li>Store contact form data in MongoDB</li>
+<li>Add authentication (login/signup)</li>
+<li>Admin dashboard</li>
+<li>Add verified cancer resources and helpline numbers</li>
+<li>Deploy the project online</li>
+</ul>
+
+
+&nbsp; &nbsp;
+
+<ul>
+<h2>Installation and Setup</h2>
+<br/>
+<li>Step 1: Clone the Repository</li>
+<li>Step 2: Install Dependencies :   <b>npm install</b></li>
+<li>Step 3: Run the Project :  <b>npm run dev</b></li>
+</ul>
+
+
+ 
