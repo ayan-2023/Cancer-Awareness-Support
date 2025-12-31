@@ -1,0 +1,51 @@
+.contact-section {
+    background-color: #f8fafc;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 4rem;
+    align-items: center;
+}
+
+.contact-info-cards {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.contact-info-card {
+    padding: 1rem;
+    background: white;
+    border-radius: var(--radius);
+    flex: 1;
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-info-label {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.contact-info-value {
+    color: var(--primary);
+}
+
+.contact-success {
+    text-align: center;
+    padding: 3rem 0;
+    color: var(--primary);
+}
+
+.contact-success-icon {
+    margin: 0 auto 1rem;
+}
+
+.contact-success-text {
+    color: var(--text-muted);
+}
+
+.btn-full {
+    width: 100%;
+}
